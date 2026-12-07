@@ -1,0 +1,8 @@
+High-quality photo prompts (use in ChatGPT image / Midjourney / Firefly, export at 2400px+ wide JPG, save into /assets with the exact file name):
+
+assets/hero.jpg (2400x1100) - "Luxury e-commerce hero photo, elegant woman reclining on an emerald green velvet sofa, wearing a cream and emerald daisy-print Egyptian cotton bra and high-waist brief with matching floral robe, flowing deep emerald silk drape on the left side with empty space for text, white hydrangea vase on the right, soft warm studio light, editorial quiet-luxury style, ultra-detailed, 8k"
+
+assets/banner2.jpg (1600x500) - "Close-up editorial photo of a woman relaxing with arm behind head, wearing emerald green cotton bralette, soft beige background, left side clean, warm natural light, premium lingerie campaign"
+
+Optional product photos (1200x1200, ivory background, flat-lay, soft shadow): "Flat-lay product photo of a [high-waist bikini brief / thong / soft cotton bra / cover-up kaftan] in cream fabric with emerald green daisy print and gold tag, luxury lingerie catalog, top-down, soft shadow, ivory background"
+Then replace the vector product drawings in index.html with <img src="assets/xxx.jpg">.
